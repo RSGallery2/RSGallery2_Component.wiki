@@ -8,24 +8,25 @@ RSGallery2 has different versions for Joomla 3.x and Joomls 2.5.x. You will want
 
 ###Downloads Joomla 3.x###
 Downloads of RSGallery2 for Joomla 3 are hosted on Github:  
-- [RSGallery2 component v4.0.6 for J!3: "com_rsgallery2_4.0.6.J3x.zip"](https://github.com/RSGallery2/RSG2_Gallery_Component/releases/download/Release_4.0.6/com_rsgallery2_4.0.6.J3x.zip)  
+- The main component for Joomla 3.x:  
+[RSGallery2 component v4.0.6 for J!3: "com_rsgallery2_4.0.6.J3x.zip"](https://github.com/RSGallery2/RSG2_Gallery_Component/releases/download/Release_4.0.6/com_rsgallery2_4.0.6.J3x.zip)  
 - Module to show latest images from RSGallery2:   
 [RSGallery2 module latest images v3.2.0 for J!3: "rsgallery2.ModLatestImages.3.2.0.zip"](https://github.com/RSGallery2/RSG2_Modul_LatestImages/releases/download/Version_3_2_0/rsgallery2.ModLatestImages.3.2.0.zip)  
-- Plugin that will replace {rsg2_display: template, GID} in an article with the corresponding RSGallery2 gallery using the template specified. 
+- Plugin that will replace {rsg2_display: template, GID} in an article with the corresponding RSGallery2 gallery using the template specified:   
 [RSGallery2 plugin display gallery v3.2.1 for J!3: "rsgallery2.PlgDisplayGallery.J3x.zip"](https://github.com/RSGallery2/RSG2_Plugin_DisplayGallery/releases/download/Version_3_2_1/rsgallery2.PlgDisplayGallery.J3x.zip)  
 - Plugin that will replace {rsg2_singledisplay: imageid, size, caption, format, clearfloat} in articles with the corresponding RSGallery2 image:   
 [RSGallery2 plugin display single v3.2.1 for J!3: "rsgallery2.PlgDisplayGallery.J3x.zip"](https://github.com/RSGallery2/RSG2_Plugin_DisplayImage/releases/download/Version_3_2_1/rsgallery2.PlgDisplaySingle.3.2.1.zip) 
 
 ###Downloads Joomla 2.5.x###
 These are currently found on Joomlacode: http://joomlacode.org/gf/project/rsgallery2/frs/, though that Joomlacode will end soon (see http://developer.joomla.org/news/602-joomlacode-is-closing.html)  
-- [RSGallery2 component v3.2.0 for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=4863) 
-- [RSGallery2 module latest galleries for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6521)  
-- [RSGallery2 module latest images for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6465)  
-- [RSGallery2 module random images for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6464)  
-- [RSGallery2 plugin display for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=2993)  
-- [RSGallery2 plugin singledisplay for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=2994)  
-- [RSGallery2 plugin gallery creator for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6685)  
-- [Community Builder plugin that shows an RSGallery2 tab within CB for J!1.7 (should work on J!2.5.x)](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6216)  
+- The main component for Joomla 2.5.x: [RSGallery2 component v3.2.0 for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=4863) 
+- Module to show latest galleries from RSGallery2: [RSGallery2 module latest galleries for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6521)  
+- Module to show latest images from RSGallery2: [RSGallery2 module latest images for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6465)  
+- Module to show random images from RSGallery2: [RSGallery2 module random images for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6464)  
+- Plugin that will replace {rsg2_display: template, GID} in an article with the corresponding RSGallery2 gallery using the template specified: [RSGallery2 plugin display for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=2993)  
+- Plugin that will replace {rsg2_singledisplay: imageid, size, caption, format, clearfloat} in articles with the corresponding RSGallery2 image: [RSGallery2 plugin singledisplay for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=2994)  
+- Plugin to automatically create a gallery for each user that is created: [RSGallery2 plugin gallery creator for J!2.5.x](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6685)  
+- Community Builder plugin that displays a tab with RSGallery2 galleries on the Community Builder User profile: [Community Builder plugin that shows an RSGallery2 tab within CB for J!1.7 (should work on J!2.5.x)](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6216)  
 
 ##Documentation##
 Documentation was written at the time of Joomla 2.5. Screenshots are therefore old, however, things work stil quite the same: [RSGallery2 Documentation](http://joomlacode.org/gf/project/rsgallery2/frs/?action=FrsReleaseBrowse&frs_package_id=6273)
@@ -35,5 +36,5 @@ RSGallery2 is one of several gallery extensions/components for the well known CM
 
 RSGallery2 is released by the GPL licence and will be free to use (as in free beer). If you like the project and want to give something back, please help out other users in the forums and share your code.
 
-RSGallery2 is a project run by volunteers. People who just love Joomla and this gallery component. So RSGallery2 needs you! How? By reporting bugs and problems in the forum, by answering questions of other users on the forum, by submitting fixes for bugs, by writing documentation... where? On www.rsgallery2.nl!
+**RSGallery2 is a project run by volunteers. People who just love Joomla and this gallery component. So RSGallery2 needs you! How? By reporting bugs and problems in the forum, by answering questions of other users on the forum, by submitting fixes for bugs, by writing documentation... where? On www.rsgallery2.nl!**
 
