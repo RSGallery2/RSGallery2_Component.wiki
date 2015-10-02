@@ -11,7 +11,7 @@ Downloads of RSGallery2 for Joomla 3 are hosted on Github:
 - The main component for Joomla 3.x:  
 [RSGallery2 component v4.0.9 for J!3: "com_rsgallery2_4.0.9.J3x.zip"](https://github.com/RSGallery2/RSGallery2_Component/releases/tag/Version_4_0_9)  
 - Module to show latest images from RSGallery2:   
-[RSGallery2 module latest images v3.2.0 for J!3: "rsgallery2.ModLatestImages.3.2.0.zip"](https://github.com/RSGallery2/RSG2_Modul_LatestImages/releases/download/Version_3_2_0/rsgallery2.ModLatestImages.3.2.0.zip)  
+[Release ](https://github.com/RSGallery2/RSGallery2_Module_LatestImages/releases)  
 - Plugin that will replace {rsg2_display: template, GID} in an article with the corresponding RSGallery2 gallery using the template specified:   
 [RSGallery2 plugin display gallery v3.2.1 for J!3: "rsgallery2.PlgDisplayGallery.J3x.zip"](https://github.com/RSGallery2/RSG2_Plugin_DisplayGallery/releases/download/Version_3_2_1/rsgallery2.PlgDisplayGallery.J3x.zip)  
 - Plugin that will replace {rsg2_singledisplay: imageid, size, caption, format, clearfloat} in articles with the corresponding RSGallery2 image:   
