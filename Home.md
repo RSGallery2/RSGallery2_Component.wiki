@@ -19,7 +19,6 @@ RSGallery2 component v4.0.9 for J!3: "com_rsgallery2_4.0.9.J3x.zip" <br>
 [Releases](https://github.com/RSGallery2/RSGallery2_Module_LatestGalleries/releases) 
 - Module to show moving thumbs from RSGallery2:   
 [Releases](https://github.com/RSGallery2/RSGallery2_Module_ThumbScroller/releases) 
- 
 - Plugin that will replace {rsg2_display: template, GID} in an article with the corresponding RSGallery2 gallery using the template specified:   
 [RSGallery2 plugin display gallery v3.2.1 for J!3: "rsgallery2.PlgDisplayGallery.J3x.zip"](https://github.com/RSGallery2/RSG2_Plugin_DisplayGallery/releases/download/Version_3_2_1/rsgallery2.PlgDisplayGallery.J3x.zip)  
 - Plugin that will replace {rsg2_singledisplay: imageid, size, caption, format, clearfloat} in articles with the corresponding RSGallery2 image:   
