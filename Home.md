@@ -10,8 +10,16 @@ RSGallery2 has different versions for Joomla 3.x and Joomls 2.5.x. You will want
 Downloads of RSGallery2 for Joomla 3 are hosted on Github:  
 - The main component for Joomla 3.x:  
 [RSGallery2 component v4.0.9 for J!3: "com_rsgallery2_4.0.9.J3x.zip"](https://github.com/RSGallery2/RSGallery2_Component/releases/tag/Version_4_0_9)  
+[Releases](https://github.com/RSGallery2/RSGallery2_Component/releases)
 - Module to show latest images from RSGallery2:   
-[Release ](https://github.com/RSGallery2/RSGallery2_Module_LatestImages/releases)  
+[Releases](https://github.com/RSGallery2/RSGallery2_Module_LatestImages/releases) 
+- Module to show random images from RSGallery2:   
+[Releases](https://github.com/RSGallery2/RSGallery2_Module_RandomImages/releases) 
+- Module to show latest galleries from RSGallery2:   
+[Releases](https://github.com/RSGallery2/RSGallery2_Module_LatestGalleries/releases) 
+- Module to show moving thumbs from RSGallery2:   
+[Releases](https://github.com/RSGallery2/RSGallery2_Module_ThumbScroller/releases) 
+ 
 - Plugin that will replace {rsg2_display: template, GID} in an article with the corresponding RSGallery2 gallery using the template specified:   
 [RSGallery2 plugin display gallery v3.2.1 for J!3: "rsgallery2.PlgDisplayGallery.J3x.zip"](https://github.com/RSGallery2/RSG2_Plugin_DisplayGallery/releases/download/Version_3_2_1/rsgallery2.PlgDisplayGallery.J3x.zip)  
 - Plugin that will replace {rsg2_singledisplay: imageid, size, caption, format, clearfloat} in articles with the corresponding RSGallery2 image:   
