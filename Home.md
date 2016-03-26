@@ -14,10 +14,8 @@ RSGallery2 component v4.1.0 for J!3: [Releases component](https://github.com/RSG
 - Module to show random images from RSGallery2: [Releases module RandomImages](https://github.com/RSGallery2/RSGallery2_Module_RandomImages/releases) 
 - Module to show latest galleries from RSGallery2: [Releases module LatestGalleries](https://github.com/RSGallery2/RSGallery2_Module_LatestGalleries/releases) 
 - Module to show moving thumbs from RSGallery2: [Releases module ThumbScroller](https://github.com/RSGallery2/RSGallery2_Module_ThumbScroller/releases) 
-- Plugin that will replace {rsg2_display: template, GID} in an article with the corresponding RSGallery2 gallery using the template specified:   
-[Releases plugin DisplayGallery](https://github.com/RSGallery2/RSG2_Plugin_DisplayGallery/releases)  
-- Plugin that will replace {rsg2_singledisplay: imageid, size, caption, format, clearfloat} in articles with the corresponding RSGallery2 image:   
-[Releases plugin DisplayImage](https://github.com/RSGallery2/RSG2_Plugin_DisplayImage/releases)
+- Plugin that will replace {rsg2_display: template, GID} in an article with the corresponding RSGallery2 gallery using the template specified: [Releases plugin DisplayGallery](https://github.com/RSGallery2/RSG2_Plugin_DisplayGallery/releases)  
+- Plugin that will replace {rsg2_singledisplay: imageid, size, caption, format, clearfloat} in articles with the corresponding RSGallery2 image: [Releases plugin DisplayImage](https://github.com/RSGallery2/RSG2_Plugin_DisplayImage/releases)
 
 ###Downloads Joomla 2.5.x###
 These are currently found on Joomlacode: http://joomlacode.org/gf/project/rsgallery2/frs/, though that Joomlacode will end soon (see http://developer.joomla.org/news/602-joomlacode-is-closing.html)  
