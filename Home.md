@@ -9,7 +9,7 @@ RSGallery2 has different versions for Joomla 3.x and Joomls 2.5.x. You will want
 ###Downloads Joomla 3.x###
 Downloads of RSGallery2 for Joomla 3 are hosted on Github:  
 - The main component for Joomla 3.x:  
-RSGallery2 component v4.1.0 for J!3: [Releases component](https://github.com/RSGallery2/RSGallery2_Component/releases)
+RSGallery2 component v4.2.0 for J!3: [Releases component](https://github.com/RSGallery2/RSGallery2_Component/releases)
 - Module to show latest images from RSGallery2: [Releases module LatestImages](https://github.com/RSGallery2/RSGallery2_Module_LatestImages/releases) 
 - Module to show random images from RSGallery2: [Releases module RandomImages](https://github.com/RSGallery2/RSGallery2_Module_RandomImages/releases) 
 - Module to show latest galleries from RSGallery2: [Releases module LatestGalleries](https://github.com/RSGallery2/RSGallery2_Module_LatestGalleries/releases) 
